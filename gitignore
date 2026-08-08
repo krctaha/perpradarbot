@@ -1,0 +1,36 @@
+# ═══════════════════════════════════════════════════════════════
+#  GİZLİ DOSYALAR — BUNLAR ASLA GITHUB'A GİTMEZ
+#  İçlerinde Telegram bot token'ı, panel şifresi ve işlem geçmişi var.
+#  Halka açık depoya sızarsa bot ele geçirilebilir.
+# ═══════════════════════════════════════════════════════════════
+perpradar_config.json
+perpradar_state.json
+karne_arsiv_*.json
+*.key
+*.pem
+.env
+
+# ── Üretilen veri (paylaşmaya gerek yok, dosyalar büyük) ──
+veri_onbellek/
+backtest_islemler.csv
+backtest_*.csv
+tarama_sonuc.txt
+lab_sonuc.txt
+tarama.log
+*.log
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── İşletim sistemi / düzenleyici ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
